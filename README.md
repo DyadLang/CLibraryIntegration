@@ -12,6 +12,16 @@ Run commands from this directory. Start with:
 julia +dyad-3.6.0 --project -e 'using Pkg; Pkg.instantiate()'
 ```
 
+## Get this demo
+
+This demo is part of the [DyadDemos](https://github.com/DyadLang/DyadDemos) collection.
+Get it on its own with:
+
+```sh
+git clone https://github.com/DyadLang/CLibraryIntegration.git
+cd CLibraryIntegration
+```
+
 ## 1. Write and build the C API
 
 [`csrc/tiremodel.h`](csrc/tiremodel.h) is the contract; the implementation is

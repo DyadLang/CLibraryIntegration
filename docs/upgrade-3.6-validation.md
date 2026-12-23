@@ -36,7 +36,7 @@ that `Sampler`. `Sampler` crosses from the continuous input clock to the discret
 output clock on purpose. No 3.5 CLI was available on this machine to recompile the
 baseline, but the same warning from the same dependency line is recorded for the
 3.5 compiler in
-[FIRFilterComponents' 3.5 report](../../FIRFilterComponents/docs/upgrade-3.5-validation.md).
+[FIRFilterComponents' 3.5 report](https://github.com/DyadLang/FIRFilterComponents/blob/main/docs/upgrade-3.5-validation.md).
 It is not new in 3.6. It does not affect results: `StatefulTransient` matches 3.5
 to 9e-13 N (below), and the discrete-reference tests pass on both versions.
 
